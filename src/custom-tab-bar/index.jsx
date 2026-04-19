@@ -1,5 +1,5 @@
+import React, { useState, useEffect } from 'react'
 import Taro from '@tarojs/taro'
-import { useState, useEffect } from 'react'
 import { CoverView, CoverImage } from '@tarojs/components'
 import './index.scss'
 
