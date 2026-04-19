@@ -4,5 +4,11 @@ module.exports = {
     stats: true
   },
   mini: {},
-  h5: {}
+  h5: {
+    devServer: {
+      devMiddleware: {
+        writeToDisk: true
+      }
+    }
+  }
 }
