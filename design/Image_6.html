@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+
+<html class="light" lang="zh-CN"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>关于 Hearthside</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200;300;400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "tertiary-fixed": "#ffdbce",
+                    "inverse-on-surface": "#f5f0ed",
+                    "primary-fixed": "#ffdad3",
+                    "on-tertiary-fixed": "#380d00",
+                    "secondary-fixed-dim": "#e7bdb1",
+                    "primary-container": "#bb5640",
+                    "tertiary": "#894b33",
+                    "secondary-container": "#fed3c7",
+                    "on-primary": "#ffffff",
+                    "on-primary-fixed": "#3e0500",
+                    "on-tertiary-fixed-variant": "#6f3720",
+                    "background": "#fdf8f5",
+                    "on-surface-variant": "#56423e",
+                    "on-primary-fixed-variant": "#7f2a18",
+                    "outline": "#89726d",
+                    "outline-variant": "#dcc0ba",
+                    "on-secondary-fixed-variant": "#5d4037",
+                    "tertiary-container": "#a66349",
+                    "on-secondary-fixed": "#2c160e",
+                    "surface-bright": "#fdf8f5",
+                    "on-error-container": "#93000a",
+                    "surface-dim": "#ded9d6",
+                    "primary-fixed-dim": "#ffb4a4",
+                    "surface-variant": "#e6e2df",
+                    "on-secondary": "#ffffff",
+                    "inverse-surface": "#32302e",
+                    "secondary": "#77574d",
+                    "error": "#ba1a1a",
+                    "surface-container-high": "#ece7e4",
+                    "on-error": "#ffffff",
+                    "on-surface": "#1c1b1a",
+                    "surface-container": "#f2edea",
+                    "surface-container-low": "#f8f3f0",
+                    "surface": "#fdf8f5",
+                    "on-tertiary": "#ffffff",
+                    "on-secondary-container": "#795950",
+                    "surface-container-lowest": "#ffffff",
+                    "inverse-primary": "#ffb4a4",
+                    "surface-container-highest": "#e6e2df",
+                    "on-tertiary-container": "#fffbff",
+                    "on-background": "#1c1b1a",
+                    "primary": "#9b3f2b",
+                    "error-container": "#ffdad6",
+                    "secondary-fixed": "#ffdbd0",
+                    "tertiary-fixed-dim": "#ffb59a",
+                    "on-primary-container": "#fffbff",
+                    "surface-tint": "#9e412d"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "fontFamily": {
+                    "headline": ["Manrope", "sans-serif"],
+                    "body": ["Manrope", "sans-serif"],
+                    "label": ["Manrope", "sans-serif"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        body { font-family: 'Manrope', 'PingFang SC', 'Microsoft YaHei', sans-serif; }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .editorial-shadow {
+            box-shadow: 0 32px 64px -16px rgba(28, 27, 26, 0.05);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+</head>
+<body class="bg-background text-on-surface min-h-screen">
+<!-- TopAppBar -->
+<nav class="w-full top-0 sticky z-50 bg-[#fdf8f5] dark:bg-[#1c1b1a] flex justify-between items-center px-6 py-4">
+<div class="flex items-center gap-4">
+<button class="hover:opacity-80 transition-opacity active:scale-95 duration-200">
+<span class="material-symbols-outlined text-[#9b3f2b] dark:text-[#bb5640]">menu</span>
+</button>
+<span class="text-2xl font-bold text-[#1c1b1a] dark:text-[#fdf8f5] font-manrope tracking-tight leading-relaxed">Hearthside</span>
+</div>
+<div class="hidden md:flex items-center gap-8">
+<a class="text-[#56423e] dark:text-[#e6e2df] hover:opacity-80 transition-opacity font-medium" href="#">首页</a>
+<a class="text-[#56423e] dark:text-[#e6e2df] hover:opacity-80 transition-opacity font-medium" href="#">播客节目</a>
+<a class="text-[#9b3f2b] dark:text-[#bb5640] font-bold hover:opacity-80 transition-opacity" href="#">关于</a>
+</div>
+<div class="w-10 h-10 rounded-full overflow-hidden border-2 border-surface-container-highest">
+<img alt="个人资料" class="w-full h-full object-cover" data-alt="close-up portrait of a woman with a warm smile and gentle eyes in a soft-lit creative studio environment" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBLH36Au9XQV4P9PEgl-zO2J9YNwwY3P42Xr2UXAZVPcIxsK_nO1YQjcDm8yZAju0VsEP7xj29cKyZST7XpdTKb_qIzh6XiTOKZ0bUJ2B2ShrlFsKZPQi5CSkYRMtPf1vo4yr3PfA6f__IM5yBWEsyY4x3KyKsbOMWfE1KvgedtqdSHt-LwDgLOC3NQuAZygfpaW0rKMrGAXEZKZZIRqaGNJFU0eBZX4HZXWptCu_uiAYNLtKfmyRMKdMZ4U2E-oVdpiTfeE3V_SJit"/>
+</div>
+</nav>
+<!-- Main Content Canvas -->
+<main class="max-w-6xl mx-auto px-6 pt-12 pb-32">
+<!-- Editorial Header Section -->
+<section class="flex flex-col md:flex-row gap-12 items-start md:items-end mb-24">
+<div class="w-full md:w-1/2 relative group">
+<div class="aspect-[4/5] overflow-hidden rounded-xl bg-surface-container-low editorial-shadow">
+<img class="w-full h-full object-cover grayscale-[20%] group-hover:scale-105 transition-transform duration-700" data-alt="high-end editorial portrait of a podcast host sitting in a cozy library with warm wooden bookshelves in a soft-focus background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDFibS_DNsoEnnJVu6kHrxoc4yAObgU9ibP6MgDv-gw__bETTUy6NFR8rU6IMOBexPkO3htQEbv86K109rfqqVlHet5PVmUcu9cdGErQwGWcEvuEGXoHRs6j_vUywCHN2k2-HC6ZM6EIlErdUkcrNlPmZioMtrx3f3D3HXjVtIr_6s0elL73ijhuG2q92R_xw28KZYSVs3ogYSbRtc-vlkDKg1AQWCCI0G2SIoEGU46lAz400NtV8QiaooBGQjB0nZMKgc8Pm988M5D"/>
+</div>
+<div class="absolute -bottom-8 -right-8 hidden lg:block w-48 h-48 bg-primary p-6 rounded-xl editorial-shadow">
+<span class="text-on-primary text-sm font-medium tracking-widest uppercase mb-2 block">始于 2018</span>
+<p class="text-on-primary text-2xl font-bold leading-tight">记录那些静谧的瞬间。</p>
+</div>
+</div>
+<div class="w-full md:w-1/2 md:pb-8">
+<span class="text-primary font-semibold tracking-widest uppercase text-xs mb-4 block">Hearthside 的声音主角</span>
+<h1 class="text-5xl md:text-7xl font-extrabold tracking-tighter text-on-surface mb-8 leading-[0.9]">Julian<br/>Vance</h1>
+<p class="text-on-surface-variant text-xl leading-relaxed font-light italic max-w-md">
+                    “我相信，当世界安静到能听见壁炉里木材碎裂的声音时，才是讲述故事的最佳时机。”
+                </p>
+</div>
+</section>
+<!-- Bio & Bento Grid Details -->
+<section class="grid grid-cols-1 md:grid-cols-12 gap-12 mb-24">
+<div class="md:col-span-7">
+<h2 class="text-2xl font-bold mb-6 text-on-surface">一场声音的旅程</h2>
+<div class="space-y-6 text-on-surface-variant text-lg leading-relaxed">
+<p>
+                        Julian Vance 是一位屡获殊荣的讲述者和声音设计师。十多年来，他一直致力于探索人类情感联结与沉浸式音频的交汇点。Hearthside 最初只是佛蒙特州森林小屋里的一个小项目，如今已成长为一个全球性的避风港，为那些追求深度、慢节奏对话的听众提供心灵的慰藉。
+                    </p>
+<p>
+                        凭借人类学研究和音乐创作的深厚背景，Julian 将每一次访谈都视为一段鲜活历史的切片。他致力于发掘那些被现代数字化噪音淹没的声音——那些从边缘地带定义文化的匠人、思想家和静默的叛逆者。
+                    </p>
+</div>
+<div class="mt-12 flex flex-wrap gap-4">
+<button class="bg-primary text-on-primary px-8 py-4 rounded-full font-bold hover:opacity-90 transition-all active:scale-95 flex items-center gap-2 editorial-shadow">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">mail</span>
+                        联系 Julian
+                    </button>
+<button class="bg-secondary-container text-on-secondary-container px-8 py-4 rounded-full font-bold hover:bg-surface-container-highest transition-all active:scale-95">
+                        媒体资料包
+                    </button>
+</div>
+</div>
+<div class="md:col-span-5 space-y-8">
+<!-- Social & Links Card -->
+<div class="bg-surface-container-low p-8 rounded-xl space-y-6">
+<h3 class="text-sm font-bold uppercase tracking-widest text-outline">社交平台</h3>
+<div class="space-y-4">
+<a class="flex items-center justify-between group p-2 -mx-2 rounded-lg hover:bg-surface-container-highest transition-colors" href="#">
+<span class="flex items-center gap-4">
+<span class="w-10 h-10 rounded-full bg-surface-container-highest flex items-center justify-center text-primary">
+<span class="material-symbols-outlined">alternate_email</span>
+</span>
+<span class="font-medium">Instagram</span>
+</span>
+<span class="material-symbols-outlined text-outline group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</a>
+<a class="flex items-center justify-between group p-2 -mx-2 rounded-lg hover:bg-surface-container-highest transition-colors" href="#">
+<span class="flex items-center gap-4">
+<span class="w-10 h-10 rounded-full bg-surface-container-highest flex items-center justify-center text-primary">
+<span class="material-symbols-outlined">rss_feed</span>
+</span>
+<span class="font-medium">周日日志 (The Sunday Journal)</span>
+</span>
+<span class="material-symbols-outlined text-outline group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</a>
+<a class="flex items-center justify-between group p-2 -mx-2 rounded-lg hover:bg-surface-container-highest transition-colors" href="#">
+<span class="flex items-center gap-4">
+<span class="w-10 h-10 rounded-full bg-surface-container-highest flex items-center justify-center text-primary">
+<span class="material-symbols-outlined">language</span>
+</span>
+<span class="font-medium">个人作品集</span>
+</span>
+<span class="material-symbols-outlined text-outline group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</a>
+</div>
+</div>
+<!-- Recognition Ticker -->
+<div class="bg-primary-container/10 p-8 rounded-xl">
+<h3 class="text-sm font-bold uppercase tracking-widest text-primary mb-4">获得奖项</h3>
+<ul class="space-y-3">
+<li class="flex items-start gap-3">
+<span class="material-symbols-outlined text-primary text-sm mt-1">star</span>
+<span class="text-on-surface-variant text-sm">2022 年度音频艺术奖 — 最佳叙事播客</span>
+</li>
+<li class="flex items-start gap-3">
+<span class="material-symbols-outlined text-primary text-sm mt-1">star</span>
+<span class="text-on-surface-variant text-sm">《每日评论》— 十大文化播客</span>
+</li>
+</ul>
+</div>
+</div>
+</section>
+<!-- Secondary Imagery -->
+<section class="grid grid-cols-2 md:grid-cols-4 gap-4 mb-24">
+<div class="aspect-square overflow-hidden rounded-xl bg-surface-container-low">
+<img class="w-full h-full object-cover" data-alt="vintage silver microphone on a dark wooden table with a soft bokeh of indoor plants" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDNTezwdXhXNYzduesD1H5fKuZy4FlzijLPXuTuvm7zRkK6oldisHGkkhXU3R_VyiyPXiYx3eJqumAqs9WZ2yK3hw4IrNeXQ7sGStpXO9WIHwjnl0Mw14NVsj-ncg2aNaMsQ-TpVnQ5bgfD8Oj4zIvG1owRH5WxynWpNysoFPy5OWsadtqLa4E6GIsGE6GuiuPz7AoncLV-vxR0bC7LkxAetSob_mXj8yXvpfKt0J6VukUBkhLZH2ggUn8NyyIo1gDUJGpeoQlgI6rF"/>
+</div>
+<div class="aspect-square overflow-hidden rounded-xl bg-surface-container-low">
+<img class="w-full h-full object-cover" data-alt="overhead view of an open notebook with handwritten notes and a ceramic mug of coffee on a rustic linen cloth" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBzOEdTvn_5G9r6JVJktnB85oiJLEP9WKaTCHprCzin_7h1_luVmBc07i3P5tdBNgRhImaEk-eHiCCF7WQtYoeE3LM_20i62-D9CuMYrs0tO9_XpeUFV34LkTYSP0qfPl-9DZP2vOmI49Op7mJL-XmGhTcbI8nMjxi1K45tnXV7BF1wSYJaPyR_yCfB7dalf8BhWD2Ej7uaxGW8GKK2D6Wz1iXC3I-mYzywaApIMFICMgyYXY31ivSbc61WJgzOlKskeFpdbBJTM28l"/>
+</div>
+<div class="aspect-square overflow-hidden rounded-xl bg-surface-container-low">
+<img class="w-full h-full object-cover" data-alt="a stacks of old books in a sunlit corner with dust motes dancing in the morning light" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB47WVqxuDkYv8zSNe6DxeLzcF4_yN-KTUvhm0BNFTMl86chVbrRLcb29XXVcw53L3wS_bR1z-vk975pn3Kv3D12moHJF3Fvs1B0mfYC8jbxvZ2vtnYYvfRFtcYalUo9K8vdiWw4fXG4Gzaf4HxyxSYi7lf6BvJFCBLOwFjUC06u7XFJm1G9i0n1cfhG0HoyzHhdOHHp3iN1sJ6WxtVZTNExQLBe0p1-PBn1NhiUlvhU8RQjUtlVNEU1ZllqupuxKhi3k0UdmmmjThm"/>
+</div>
+<div class="aspect-square overflow-hidden rounded-xl bg-surface-container-low">
+<img class="w-full h-full object-cover" data-alt="close-up of professional audio mixing board with soft colorful light reflecting on the faders" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCrcI0ShOY6CJMGRByTnVmFarmHdCZ93NLGKO4Aag6SX-6VdcSP96aLV0OYhSL59okeVsL5qPRwqPpzlTVD3dkZxZ5s5ff6ynxK6321TReqyTE-M2GPTnoW-KgUIRjvRaCsfd2m5K_12I9KK7KRuhTlJDdHKO0peM-uuD_Y4pNUwob56lTKJifCKsLmh4oEqSVqJs8dO_RrVUdGiB9G5-G6ESDhKUixCsXgJzxbvUZU5hwcEYjd3Dl9Oy2ltMcPc-rU_nkwJJyVsJbk"/>
+</div>
+</section>
+</main>
+<!-- BottomNavBar -->
+<nav class="md:hidden fixed bottom-0 left-0 w-full flex justify-around items-center px-4 pb-6 pt-2 bg-[#f8f3f0]/80 dark:bg-[#2a2827]/80 backdrop-blur-xl z-50 rounded-t-3xl shadow-[0_-8px_32px_rgba(28,27,26,0.05)]">
+<a class="flex flex-col items-center justify-center text-[#56423e] dark:text-[#e6e2df] px-5 py-2 hover:bg-[#e6e2df] dark:hover:bg-[#3d3a39] active:scale-90 transition-transform" href="#">
+<span class="material-symbols-outlined">home</span>
+<span class="font-manrope text-[10px] uppercase tracking-wider mt-1">首页</span>
+</a>
+<a class="flex flex-col items-center justify-center text-[#56423e] dark:text-[#e6e2df] px-5 py-2 hover:bg-[#e6e2df] dark:hover:bg-[#3d3a39] active:scale-90 transition-transform" href="#">
+<span class="material-symbols-outlined">subscriptions</span>
+<span class="font-manrope text-[10px] uppercase tracking-wider mt-1">节目</span>
+</a>
+<a class="flex flex-col items-center justify-center bg-[#fed3c7] dark:bg-[#9b3f2b]/20 text-[#795950] dark:text-[#fed3c7] rounded-2xl px-5 py-2 active:scale-90 transition-transform" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">info</span>
+<span class="font-manrope text-[10px] uppercase tracking-wider mt-1">关于</span>
+</a>
+</nav>
+</body></html>

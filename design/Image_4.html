@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+
+<html class="light" lang="zh-CN"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200;300;400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "tertiary-fixed": "#ffdbce",
+                    "inverse-on-surface": "#f5f0ed",
+                    "primary-fixed": "#ffdad3",
+                    "on-tertiary-fixed": "#380d00",
+                    "secondary-fixed-dim": "#e7bdb1",
+                    "primary-container": "#bb5640",
+                    "tertiary": "#894b33",
+                    "secondary-container": "#fed3c7",
+                    "on-primary": "#ffffff",
+                    "on-primary-fixed": "#3e0500",
+                    "on-tertiary-fixed-variant": "#6f3720",
+                    "background": "#fdf8f5",
+                    "on-surface-variant": "#56423e",
+                    "on-primary-fixed-variant": "#7f2a18",
+                    "outline": "#89726d",
+                    "outline-variant": "#dcc0ba",
+                    "on-secondary-fixed-variant": "#5d4037",
+                    "tertiary-container": "#a66349",
+                    "on-secondary-fixed": "#2c160e",
+                    "surface-bright": "#fdf8f5",
+                    "on-error-container": "#93000a",
+                    "surface-dim": "#ded9d6",
+                    "primary-fixed-dim": "#ffb4a4",
+                    "surface-variant": "#e6e2df",
+                    "on-secondary": "#ffffff",
+                    "inverse-surface": "#32302e",
+                    "secondary": "#77574d",
+                    "error": "#ba1a1a",
+                    "surface-container-high": "#ece7e4",
+                    "on-error": "#ffffff",
+                    "on-surface": "#1c1b1a",
+                    "surface-container": "#f2edea",
+                    "surface-container-low": "#f8f3f0",
+                    "surface": "#fdf8f5",
+                    "on-tertiary": "#ffffff",
+                    "on-secondary-container": "#795950",
+                    "surface-container-lowest": "#ffffff",
+                    "inverse-primary": "#ffb4a4",
+                    "surface-container-highest": "#e6e2df",
+                    "on-tertiary-container": "#fffbff",
+                    "on-background": "#1c1b1a",
+                    "primary": "#9b3f2b",
+                    "error-container": "#ffdad6",
+                    "secondary-fixed": "#ffdbd0",
+                    "tertiary-fixed-dim": "#ffb59a",
+                    "on-primary-container": "#fffbff",
+                    "surface-tint": "#9e412d"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "2xl": "1rem",
+                    "3xl": "1.5rem",
+                    "full": "9999px"
+            },
+            "fontFamily": {
+                    "headline": ["Manrope", "sans-serif"],
+                    "body": ["Manrope", "sans-serif"],
+                    "label": ["Manrope", "sans-serif"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body { font-family: 'Manrope', sans-serif; }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+</head>
+<body class="bg-background text-on-surface selection:bg-secondary-container">
+<!-- TopAppBar -->
+<header class="w-full top-0 sticky bg-[#fdf8f5] dark:bg-[#1c1b1a] z-50">
+<div class="flex justify-between items-center px-6 py-4 w-full">
+<div class="flex items-center gap-4">
+<button class="text-[#9b3f2b] dark:text-[#bb5640] hover:opacity-80 transition-opacity active:scale-95 duration-200">
+<span class="material-symbols-outlined">menu</span>
+</button>
+<h1 class="text-2xl font-bold text-[#1c1b1a] dark:text-[#fdf8f5] font-manrope tracking-tight leading-relaxed">Hearthside</h1>
+</div>
+<div class="flex items-center gap-6">
+<nav class="hidden md:flex gap-8 text-sm font-manrope">
+<a class="text-[#56423e] dark:text-[#e6e2df] hover:opacity-80 transition-opacity" href="#">首页</a>
+<a class="text-[#9b3f2b] dark:text-[#bb5640] font-bold hover:opacity-80 transition-opacity" href="#">节目</a>
+<a class="text-[#56423e] dark:text-[#e6e2df] hover:opacity-80 transition-opacity" href="#">关于</a>
+</nav>
+<img alt="Profile picture" class="w-10 h-10 rounded-full object-cover border-2 border-surface-container-highest" data-alt="close-up portrait of a woman with warm lighting and a soft artistic background for a profile avatar" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCKH-2fcF7n1HLeHC3YPlDAs-ktYVicP_qwLyUyn90wUcXeTldHHxORJ6RT5q10aj5QkgULy5lmD5J1W8Ove89g5fZYj8qjDI830rbSKbdmyxiZlMy9yLXti1nWjCDSC4lGubXuCVmFT6QGxRo-Z40gJanhyPCh4vzZazEWq0E53rKzt_y4QfxQzEr-qG7Sm8loeBzVG0kt9IKlC4E2l91_AzHYNiCdbREai8oFI9an_kd63h5u38HESQHsNTBpcunP5cxj17XxW93j"/>
+</div>
+</div>
+</header>
+<main class="max-w-5xl mx-auto px-6 pt-12 pb-32">
+<!-- Editorial Header Section -->
+<section class="mb-16">
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-8">
+<div class="max-w-2xl">
+<span class="text-primary font-bold tracking-widest text-xs uppercase mb-4 block">归档</span>
+<h2 class="text-5xl md:text-7xl font-bold tracking-tighter mb-6 text-on-surface">故事全集</h2>
+<p class="text-on-surface-variant text-lg leading-relaxed max-w-lg">
+                        探索我们的亲密对话、沉思以及炉边的声音。
+                    </p>
+</div>
+<!-- Simple Filtering / Sorting -->
+<div class="flex flex-wrap gap-3">
+<button class="px-6 py-2 rounded-full bg-primary text-on-primary text-sm font-semibold transition-all hover:opacity-90">最新</button>
+<button class="px-6 py-2 rounded-full bg-surface-container-highest text-on-surface-variant text-sm font-semibold transition-all hover:bg-surface-container-high">最早</button>
+<button class="px-4 py-2 rounded-full bg-surface-container-low text-on-surface-variant text-sm flex items-center gap-2 border border-outline-variant/20">
+<span class="material-symbols-outlined text-sm">tune</span>
+<span>筛选</span>
+</button>
+</div>
+</div>
+</section>
+<!-- Episode List Layout -->
+<div class="space-y-12">
+<!-- Episode Item 1 -->
+<article class="group relative flex flex-col md:flex-row gap-8 items-start md:items-center">
+<div class="relative w-full md:w-64 aspect-[4/3] overflow-hidden rounded-2xl bg-surface-container-low">
+<img alt="Episode thumbnail" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="warm cozy interior of a cabin with sunlight streaming through the window and a wooden table" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDN1h_o8XYa7VRH_mkM7kL1_qyEAwbhN75TLyTaFRpk_nl3Ko6kV1mOL5OEdzghpooTwGrhDBq8erOJkrGD4PVmZqLQXNlE6nAqNOoSBdR3S2aPAQua9vlCq0QgO4zqd2QONRl00zREexCbPXfrjm4tdFIapflatjlK0wbTBlPMlwuLz9mBU_Mdg24AM4J6uYhurH__rcpoJIOjMtkHa8b36NFUD_zFqk8aIueBedAg6BqYZ7dJM5bA0EH6-9dQqIMHcK8PUshTaymf"/>
+<div class="absolute inset-0 bg-primary/10 opacity-0 group-hover:opacity-100 transition-opacity"></div>
+</div>
+<div class="flex-1 space-y-3">
+<div class="flex items-center gap-3 text-sm text-on-surface-variant font-medium">
+<span>2023年11月14日</span>
+<span class="w-1 h-1 rounded-full bg-outline-variant"></span>
+<span>42 分钟</span>
+</div>
+<h3 class="text-3xl font-bold tracking-tight text-on-surface group-hover:text-primary transition-colors cursor-pointer">慢生活的艺术</h3>
+<p class="text-on-surface-variant text-base leading-relaxed line-clamp-2 max-w-xl">
+                        探索仪式感十足的咖啡冲泡以及世界醒来前的宁静时刻所蕴含的治愈力量。
+                    </p>
+<div class="flex items-center gap-6 pt-2">
+<button class="w-14 h-14 rounded-full bg-primary text-on-primary flex items-center justify-center transition-all hover:scale-110 active:scale-95 shadow-lg">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">play_arrow</span>
+</button>
+<button class="text-on-surface-variant hover:text-primary transition-colors">
+<span class="material-symbols-outlined">bookmark_add</span>
+</button>
+<button class="text-on-surface-variant hover:text-primary transition-colors">
+<span class="material-symbols-outlined">share</span>
+</button>
+</div>
+</div>
+</article>
+<!-- Tonal Shift Divider Area (No-Line Rule) -->
+<div class="h-px w-full bg-gradient-to-r from-transparent via-outline-variant/20 to-transparent"></div>
+<!-- Episode Item 2 -->
+<article class="group relative flex flex-col md:flex-row-reverse gap-8 items-start md:items-center">
+<div class="relative w-full md:w-64 aspect-[4/3] overflow-hidden rounded-2xl bg-surface-container-low">
+<img alt="Episode thumbnail" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="vintage vinyl player playing a record in a room with soft ambient warm lighting and plants" src="https://lh3.googleusercontent.com/aida-public/AB6AXuANuzRwDBX6ykzjVA8A-BjzKxPppZJtzvOWFylG-t8rHxVjLQ9AAuKxVWKsB8Yl83ibu97dPReT48oyxMURZv8L6owkNydKN74eo9k8SilDNU5EgrBTkdtQaUIATK95MJ3bUJEDXnFRaYGSIbSroIx_uXEX7n1uVgQNe-TE1UDHycepKSkWqLQBIeZN-rWdFd8INfqrqxLdae54EDriZFy2MMprXuUyX27be-5NhbenEQSMQfzm_cFrG93KeenX0MOslvL6xqg8YYdL"/>
+<div class="absolute inset-0 bg-primary/10 opacity-0 group-hover:opacity-100 transition-opacity"></div>
+</div>
+<div class="flex-1 space-y-3 md:text-right md:flex md:flex-col md:items-end">
+<div class="flex items-center md:flex-row-reverse gap-3 text-sm text-on-surface-variant font-medium">
+<span>2023年11月07日</span>
+<span class="w-1 h-1 rounded-full bg-outline-variant"></span>
+<span>58 分钟</span>
+</div>
+<h3 class="text-3xl font-bold tracking-tight text-on-surface group-hover:text-primary transition-colors cursor-pointer">黑胶复兴与尘封的律动</h3>
+<p class="text-on-surface-variant text-base leading-relaxed line-clamp-2 max-w-xl">
+                        与资深收藏家对话，探讨为何唱片的摩擦声在数字流媒体时代依然如此动人。
+                    </p>
+<div class="flex items-center gap-6 pt-2">
+<button class="w-14 h-14 rounded-full bg-primary text-on-primary flex items-center justify-center transition-all hover:scale-110 active:scale-95 shadow-lg">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">play_arrow</span>
+</button>
+<button class="text-on-surface-variant hover:text-primary transition-colors">
+<span class="material-symbols-outlined">bookmark_add</span>
+</button>
+<button class="text-on-surface-variant hover:text-primary transition-colors">
+<span class="material-symbols-outlined">share</span>
+</button>
+</div>
+</div>
+</article>
+<!-- Tonal Shift Divider Area -->
+<div class="h-px w-full bg-gradient-to-r from-transparent via-outline-variant/20 to-transparent"></div>
+<!-- Episode Item 3 -->
+<article class="group relative flex flex-col md:flex-row gap-8 items-start md:items-center">
+<div class="relative w-full md:w-64 aspect-[4/3] overflow-hidden rounded-2xl bg-surface-container-low">
+<img alt="Episode thumbnail" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="misty mountain landscape at dawn with soft ethereal blue and orange light" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDyWzIRnLmlFXpT970EphBLpd09GLWe5r9dfYxWsgRr49FYq8xexZ7KCJkk2Q2cmc59aztYaEQIlx1JxO6JLPLs4bvMQZdSIn8DxvhRjhwsgHHzSloUFwz9ppgw4Q8I0WxdyrSvHcFUGZeHpgd-6UPNsFurIB5JG_RKOJ6OoTZcqNTvro70Jh80zS9BsltYZCuxbelviXD1FkN9s4VM02mUBa088w0rXR7lMVeW0dUUbhCoaZ7NA8bF6FqomCWhzq07l6btVrkOV90f"/>
+<div class="absolute inset-0 bg-primary/10 opacity-0 group-hover:opacity-100 transition-opacity"></div>
+</div>
+<div class="flex-1 space-y-3">
+<div class="flex items-center gap-3 text-sm text-on-surface-variant font-medium">
+<span>2023年10月31日</span>
+<span class="w-1 h-1 rounded-full bg-outline-variant"></span>
+<span>35 分钟</span>
+</div>
+<h3 class="text-3xl font-bold tracking-tight text-on-surface group-hover:text-primary transition-colors cursor-pointer">草地上的薄雾</h3>
+<p class="text-on-surface-variant text-base leading-relaxed line-clamp-2 max-w-xl">
+                        特别的外景录音节目，记录了皮克区日出时的环境音效。
+                    </p>
+<div class="flex items-center gap-6 pt-2">
+<button class="w-14 h-14 rounded-full bg-primary text-on-primary flex items-center justify-center transition-all hover:scale-110 active:scale-95 shadow-lg">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">play_arrow</span>
+</button>
+<button class="text-on-surface-variant hover:text-primary transition-colors">
+<span class="material-symbols-outlined">bookmark_add</span>
+</button>
+<button class="text-on-surface-variant hover:text-primary transition-colors">
+<span class="material-symbols-outlined">share</span>
+</button>
+</div>
+</div>
+</article>
+</div>
+<!-- Pagination / Load More -->
+<div class="mt-24 flex justify-center">
+<button class="group flex flex-col items-center gap-4">
+<span class="text-on-surface-variant font-bold text-sm tracking-widest uppercase">加载更多章节</span>
+<div class="w-12 h-12 rounded-full border-2 border-outline-variant/30 flex items-center justify-center group-hover:border-primary transition-colors">
+<span class="material-symbols-outlined text-on-surface-variant group-hover:text-primary">expand_more</span>
+</div>
+</button>
+</div>
+</main>
+<!-- BottomNavBar (Mobile Only) -->
+<nav class="md:hidden fixed bottom-0 left-0 w-full flex justify-around items-center px-4 pb-6 pt-2 bg-[#f8f3f0]/80 dark:bg-[#2a2827]/80 backdrop-blur-xl z-50 rounded-t-3xl shadow-[0_-8px_32px_rgba(28,27,26,0.05)]">
+<a class="flex flex-col items-center justify-center text-[#56423e] dark:text-[#e6e2df] px-5 py-2 hover:bg-[#e6e2df] dark:hover:bg-[#3d3a39] active:scale-90 transition-transform" href="#">
+<span class="material-symbols-outlined">home</span>
+<span class="font-manrope text-[10px] uppercase tracking-wider mt-1">首页</span>
+</a>
+<a class="flex flex-col items-center justify-center bg-[#fed3c7] dark:bg-[#9b3f2b]/20 text-[#795950] dark:text-[#fed3c7] rounded-2xl px-5 py-2 active:scale-90 transition-transform" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">subscriptions</span>
+<span class="font-manrope text-[10px] uppercase tracking-wider mt-1">节目</span>
+</a>
+<a class="flex flex-col items-center justify-center text-[#56423e] dark:text-[#e6e2df] px-5 py-2 hover:bg-[#e6e2df] dark:hover:bg-[#3d3a39] active:scale-90 transition-transform" href="#">
+<span class="material-symbols-outlined">info</span>
+<span class="font-manrope text-[10px] uppercase tracking-wider mt-1">关于</span>
+</a>
+</nav>
+<!-- Global Floating Mini Player (Editorial Detail) -->
+<div class="fixed bottom-24 md:bottom-8 right-6 left-6 md:left-auto md:w-96 bg-surface-container-low/90 backdrop-blur-2xl rounded-2xl p-4 shadow-2xl border border-outline-variant/10 flex items-center gap-4 z-40 translate-y-0">
+<div class="w-12 h-12 rounded-lg bg-surface-container-high flex-shrink-0 overflow-hidden">
+<img alt="Playing episode" class="w-full h-full object-cover" data-alt="thumbnail for the current playing podcast episode" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCsbFX41T2Vw4d_z-fgesEBkoOqE5LBT2Lqq3cbviMDF2obRidpp0OEXi2kf-zsnHRqLSmH-r5ALj1Sfr6GsFI1B31KJclxoHorPFwAixK46h7WAtRqpbvCwqLT1N5OL1mjwUAUgqj6K14RLit3GTwXQCcU3ok1eXoLTJBTRA0T_1U56FL1ehRti_HEQSkO3kzW2IO6-0mb6DKJcoBDUmteM1z8crlIyo-dDU3DBEu5U66xQklNTcm2HcXeOAsT9kf3WkO6oJ0CN92L"/>
+</div>
+<div class="flex-1 min-w-0">
+<p class="text-xs font-bold text-primary truncate uppercase tracking-tighter">正在播放</p>
+<h4 class="text-sm font-bold text-on-surface truncate">慢生活的艺术</h4>
+</div>
+<div class="flex items-center gap-2">
+<button class="w-10 h-10 flex items-center justify-center text-on-surface">
+<span class="material-symbols-outlined">skip_previous</span>
+</button>
+<button class="w-10 h-10 rounded-full bg-primary text-on-primary flex items-center justify-center">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">play_arrow</span>
+</button>
+<button class="w-10 h-10 flex items-center justify-center text-on-surface">
+<span class="material-symbols-outlined">skip_next</span>
+</button>
+</div>
+</div>
+</body></html>
